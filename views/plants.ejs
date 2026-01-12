@@ -1,0 +1,9 @@
+<table>
+    <tr><th>ID</th><th>Név</th></tr>
+    <% plants.forEach(p => { %>
+        <tr>
+            <td><%= p.id %></td>
+            <td><%= p.name %></td>
+        </tr>
+    <% }) %>
+</table>
